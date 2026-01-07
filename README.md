@@ -51,8 +51,8 @@ A comprehensive Zoom clone built with Next.js and TypeScript, enabling secure vi
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/yoom.git
-   cd yoom
+   git clone https://github.com/KATRAVATHRAJESH-04/advanced_learning.git
+   cd advanced_learning
    ```
 
 2. Install dependencies:
